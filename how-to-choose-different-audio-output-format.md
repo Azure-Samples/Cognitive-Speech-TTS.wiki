@@ -3,14 +3,14 @@ The TTS service support various audio format. The audio format could vary in the
 In streaming mode, the service will send the first audio bytes as soon as possible. the client can start to render when it caches enough data to render.  While in non streaming mode,  the service will send all audio data until it finishes synthesizing. 
 
 Streaming format:
-   raw-16khz-16bit-mono-pcm
-   raw-8khz-8bit-mono-mulaw
-   raw-16khz-16bit-mono-truesilk
-   audio-16khz-128kbitrate-mono-mp3
-   audio-16khz-64kbitrate-mono-mp3
-   audio-16khz-32kbitrate-mono-mp3
+*    raw-16khz-16bit-mono-pcm
+*    raw-8khz-8bit-mono-mulaw
+*    raw-16khz-16bit-mono-truesilk
+*    audio-16khz-128kbitrate-mono-mp3
+*    audio-16khz-64kbitrate-mono-mp3
+*    audio-16khz-32kbitrate-mono-mp3
 
 Non streaming format:
-   riff-16khz-16bit-mono-pcm
-   riff-8khz-8bit-mono-mulaw
+*    riff-16khz-16bit-mono-pcm
+*    riff-8khz-8bit-mono-mulaw
 
