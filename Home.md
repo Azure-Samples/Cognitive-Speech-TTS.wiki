@@ -3,3 +3,5 @@ Welcome to the Cognitive-Speech-TTS wiki!  This wiki will list some tips when us
 [[How to reduce HTTP call latency to TTS service]]
 
 [[How to choose different audio output format]]
+
+if you have more questions or issues, please feel free to open issues. We will review and follow up. 
