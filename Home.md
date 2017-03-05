@@ -4,4 +4,6 @@ Welcome to the Cognitive-Speech-TTS wiki!  This wiki will list some tips when us
 
 [[How to choose different audio output format]]
 
+[[where can I see the demo or app using cognitive TTS service?]]
+
 if you have more questions or issues, please feel free to open issues. We will review and follow up. 
