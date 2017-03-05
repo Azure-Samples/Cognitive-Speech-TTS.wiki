@@ -10,7 +10,11 @@ Streaming format:
 *    audio-16khz-64kbitrate-mono-mp3
 *    audio-16khz-32kbitrate-mono-mp3
 
+the truesilk format need to be decoded using silk codec.  we will publish samples later. 
+
 Non streaming format:
 *    riff-16khz-16bit-mono-pcm
 *    riff-8khz-8bit-mono-mulaw
+
+
 
