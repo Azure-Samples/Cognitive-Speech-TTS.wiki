@@ -1,6 +1,6 @@
 The TTS service support various audio format. The audio format could vary in the bitrate and also streaming vs non-streaming.
 
-In streaming mode, the service will send the first audio bytes as soon as possible. the client can start to render when it caches enough data to render.  While in non streaming mode,  the service will send all audio data until it finishes synthesizing. 
+In streaming mode, the service will send the first audio bytes as soon as possible. the client can start to render when it caches enough data to render. This can reduce user percieved latency siganificantly. While in non streaming mode,  the service will send all audio data until it finishes synthesizing. 
 
 Streaming format:
 *    raw-16khz-16bit-mono-pcm
