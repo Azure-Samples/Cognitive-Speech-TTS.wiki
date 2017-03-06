@@ -1,4 +1,4 @@
-The TTS service support various audio format. The audio format could vary in the bitrate and also streaming vs non-streaming.
+The TTS service supports various audio format. The audio format could vary in the bitrate and also streaming vs non-streaming.
 
 In streaming mode, the service will send the first audio bytes as soon as possible. the client can start to render when it caches enough data to render. This can reduce user percieved latency siganificantly. While in non streaming mode,  the service will send all audio data until it finishes synthesizing. 
 
@@ -16,5 +16,5 @@ Non streaming format:
 *    riff-16khz-16bit-mono-pcm
 *    riff-8khz-8bit-mono-mulaw
 
-
+If you want more format to be supported, feel free to open issues to track!
 
