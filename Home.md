@@ -2,7 +2,7 @@
 
 This wiki will list some tips when using Cognitive TTS service. 
 
-[[How to use cognitive service TTS SR in IVR]
+[[How to use cognitive service TTS SR in IVR]]
 
 [[How to reduce HTTP call latency to TTS service]]
 
