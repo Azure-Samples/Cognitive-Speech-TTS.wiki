@@ -1,6 +1,6 @@
-# Welcome to the Cognitive-Speech-TTS wiki! 
+# Welcome to the Azure Text To Speech Service (former Cognitive-Speech-TTS wiki)! 
 
-This wiki will list some tips when using Cognitive TTS service. Here you can find the common asked questions and the release update notes for the new features. 
+This wiki will list some tips when using Azure TTS service. Here you can find the common asked questions and the release update notes for the new features. 
 
 # Cognitive Speech Release Notes
 
