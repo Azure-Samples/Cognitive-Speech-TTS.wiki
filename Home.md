@@ -2,6 +2,8 @@
 
 This wiki will list some tips when using Cognitive TTS service. 
 
+# Cognitive Speech Release Notes
+
 
 # HowTos 
 
