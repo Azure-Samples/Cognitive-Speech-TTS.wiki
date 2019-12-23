@@ -1,2 +1,2 @@
 * Azure TTS: Empower every person and every organization on the planet to have a delightful digital voice!
-* Azure Custom Voice: Build your one-of-a-kind [Custom Voice](http://customvoice.ai/) and close to human Neural TTS  in cloud and edge!
+* Azure Custom Voice: Build your one-of-a-kind [Custom Voice](https://speech.microsoft.com/customvoice) and close to human Neural TTS  in cloud and edge!
