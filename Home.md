@@ -7,7 +7,7 @@ This wiki will list some tips when using Azure TTS service. Here you can find th
 * [[2019.12 updates]]
 
 # HowTos 
-- [[How to get word boundary events using Azure TTS]]
+- [[How to get word time stamp events using Azure TTS]]
 - [[How to use SSML]]
 - [[How to synthesize long sentences to a single audio file]]
 - [[How to use cognitive service TTS SR in IVR]]
