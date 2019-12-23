@@ -3,8 +3,8 @@
 This wiki will list some tips when using Azure TTS service. Here you can find the common asked questions and the release update notes for the new features. 
 
 # Azure TTS Update Notes
-[[2020.01 updates]]
-[[2019.12 updates]]
+* [[2020.01 updates]]
+* [[2019.12 updates]]
 
 # HowTos 
 - [[How to use SSML]]
