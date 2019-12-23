@@ -1,4 +1,4 @@
-Azure TTS can return the audio time stamp and the words spoken from the SDK
+Azure TTS can return the audio time stamp and the words spoken from the SDK.   With this feature, in Microsoft Edge, the word can be highlighted when it is reading out. It is a useful feature for immersive reading scenario like ebook reading.
 
 Here is a sample. Look at SynthesisWordBoundaryEventAsync function in this sample file: 
 
