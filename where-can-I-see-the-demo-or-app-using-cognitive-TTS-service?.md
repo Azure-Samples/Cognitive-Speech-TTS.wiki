@@ -1,4 +1,4 @@
-# Welcome developers to submit your app! We will list it here. 
+Here we list the application that uses Azure TTS. Welcome developers to submit your app! We will list it here. 
 
 ## Microsoft Edge:  use Azure TTS including Neural TTS for reading web page aloud
 https://www.microsoftedgeinsider.com/en-us/download?form=MI13E8&OCID=MI13E8
