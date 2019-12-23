@@ -1,4 +1,5 @@
-You could test the SSML here using http://aka.ms/neuraltts
+For full SSML document, please see [SSML document](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/speech-synthesis-markup). Here we provide some more common samples to use SSML features supported by Azure TTS. 
+
 
 # Use SSML audio
 ``
