@@ -6,6 +6,7 @@ This wiki will list some tips when using Azure TTS service. Here you can find th
 
 
 # HowTos 
+- [[How to use SSML]]
 - [[How to synthesize long sentences to a single audio file]]
 - [[How to use cognitive service TTS SR in IVR]]
 - [[How to reduce HTTP call latency to TTS service]]
