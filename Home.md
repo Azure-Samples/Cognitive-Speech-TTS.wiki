@@ -1,6 +1,6 @@
 ## Welcome to the Azure TTS (Text To Speech) Wiki
 
-This wiki lists some tips of using Azure TTS service. Here you can find the common asked questions, technical howtos and the release update notes for the new features. It is meant to be supplement for the office Azure documentation. 
+This wiki lists some tips of using Azure TTS service. Here you can find the common asked questions, technical howtos and the release update notes for the new features. It is maintained by the Azure TTS dev team and is meant to be supplement for the office Azure documentation. 
 
 # Azure TTS Update Notes
 * [[2020.01 updates]]
