@@ -10,6 +10,7 @@ This wiki will list some tips when using Azure TTS service. Here you can find th
 - [[Where can I see the demo or app using cognitive TTS service?]]
 - [[What is the quality of Azure TTS]]
 - [[What is the latency of calling Azure TTS]]
+- [[Cloud vs Edge TTS]]
 
 # Technical HowTos 
 - [[How to increase TTS request limits?]]
