@@ -15,6 +15,7 @@ https://venturebeat.com/2019/05/06/cheetah-mobile-unveils-international-version-
 ``
 CM Translator is powered by AI technology from Microsoft Azure Cognitive Services, including machine translation and neural TTS capabilities, as well as Automatic Speech Recognition from OrionStar.
 ``
+[[https://www.youtube.com/watch?v=aMksXITBntA]] 
 
 ## XiaoMi Translator 
 https://www.lowyat.net/2018/161928/xiaomi-konjac-ai-translator-powered-by-microsoft/
@@ -22,4 +23,4 @@ https://www.lowyat.net/2018/161928/xiaomi-konjac-ai-translator-powered-by-micros
 ``
 According to the official website, the AI Translator features speech, natural language, and machine translation modules powered by Microsoft alongside self-learning capability that helps the device improve its translation results over time.
 ``
-
+Demo: [[https://www.youtube.com/watch?v=8_aB1-Awxz4]]
