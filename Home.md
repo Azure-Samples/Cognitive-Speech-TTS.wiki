@@ -2,6 +2,10 @@
 
 This wiki lists some tips of using Azure TTS service. Here you can find the common asked questions, technical howtos and the release update notes for the new features. It is maintained by the Azure TTS engineering team and is meant to be supplement for the [official Azure speech documentation](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/text-to-speech). 
 
+# How to get support
+- open a github issue for programming issues
+- open azure ticket to investigate subscription specific issues. 
+
 # Azure TTS Update Notes
 * [[2020.01 updates]]
 * [[2019.12 updates]]
