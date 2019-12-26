@@ -6,6 +6,10 @@ This wiki will list some tips when using Azure TTS service. Here you can find th
 * [[2020.01 updates]]
 * [[2019.12 updates]]
 
+# FAQs
+- [[What is the quality of Azure TTS]]
+- [[What is the latency of calling Azure TTS]]
+
 # HowTos 
 - [[How to increase TTS request limits?]]
 - [[How to add client connection ID for debugging purpose]]
