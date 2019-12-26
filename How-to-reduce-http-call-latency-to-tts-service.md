@@ -9,3 +9,5 @@ For network latency,  HTTP connection usually takes time. When possible, try fol
 2. Reuse the HTTP connection
    For example, in C#, reuse HttpClient object for each request. Don't create a new one. 
 
+Now, it is recommended to use speech SDK to call TTS service. It has a lot of samples in different languages to call TTS from service or client. See more [[https://github.com/Azure-Samples/cognitive-services-speech-sdk]]
+
