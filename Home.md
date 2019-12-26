@@ -26,6 +26,6 @@ This wiki lists some tips of using Azure TTS service. Here you can find the comm
 # How to get support
 - open a [github issue](https://github.com/Azure-Samples/Cognitive-Speech-TTS/issues) for programming issues
 - post on [stackoverflow](https://stackoverflow.com/questions/tagged/microsoft-cognitive+speech)
-- open[Azure ticket](https://docs.microsoft.com/en-us/azure/azure-supportability/how-to-create-azure-support-request) to investigate subscription specific issues. 
+- open [Azure ticket](https://docs.microsoft.com/en-us/azure/azure-supportability/how-to-create-azure-support-request) to investigate subscription specific issues. 
 
 If you have more questions or issues, please feel free to open issues. We will review and follow up. 
