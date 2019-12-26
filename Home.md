@@ -7,10 +7,11 @@ This wiki will list some tips when using Azure TTS service. Here you can find th
 * [[2019.12 updates]]
 
 # FAQs
+- [[Where can I see the demo or app using cognitive TTS service?]]
 - [[What is the quality of Azure TTS]]
 - [[What is the latency of calling Azure TTS]]
 
-# HowTos 
+# Technical HowTos 
 - [[How to increase TTS request limits?]]
 - [[How to add client connection ID for debugging purpose]]
 - [[How to get word time stamp events using Azure TTS]]
@@ -19,6 +20,6 @@ This wiki will list some tips when using Azure TTS service. Here you can find th
 - [[How to use cognitive service TTS SR in IVR]]
 - [[How to reduce HTTP call latency to TTS service]]
 - [[How to choose different audio output format]]
-- [[Where can I see the demo or app using cognitive TTS service?]]
+
 
 If you have more questions or issues, please feel free to open issues. We will review and follow up. 
