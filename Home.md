@@ -2,10 +2,6 @@
 
 This wiki lists some tips of using Azure TTS service. Here you can find the common asked questions, technical howtos and the release update notes for the new features. It is maintained by the Azure TTS engineering team and is meant to be supplement for the [official Azure speech documentation](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/text-to-speech). 
 
-# How to get support
-- open a github issue for programming issues
-- open azure ticket to investigate subscription specific issues. 
-
 # Azure TTS Update Notes
 * [[2020.01 updates]]
 * [[2019.12 updates]]
@@ -27,5 +23,9 @@ This wiki lists some tips of using Azure TTS service. Here you can find the comm
 - [[How to reduce HTTP call latency to TTS service]]
 - [[How to choose different audio output format]]
 
+# How to get support
+- open a [github issue](https://github.com/Azure-Samples/Cognitive-Speech-TTS/issues) for programming issues
+- post on [stackoverflow](https://stackoverflow.com/questions/tagged/microsoft-cognitive+speech)
+- open[Azure ticket](https://docs.microsoft.com/en-us/azure/azure-supportability/how-to-create-azure-support-request) to investigate subscription specific issues. 
 
 If you have more questions or issues, please feel free to open issues. We will review and follow up. 
