@@ -8,7 +8,7 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 
 # FAQs
 - [[What Azure TTS?]]
-- [[where can I see the demo or app using Azure TTS service?]]
+- [[Where can I see the demo or app using Azure TTS service?]]
 - [[What is the latency of calling Azure TTS]]
 - [[Cloud vs Edge TTS]]
 
