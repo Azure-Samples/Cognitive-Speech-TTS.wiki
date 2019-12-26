@@ -1,3 +1,8 @@
 Latency is very critical metrics for a production speech application. It is also a key metrics in Azure TTS production development. We try best to optimize the run-time and models for minimum latency while keeping the best quality. 
 
-Latency test needs to be conducted in a specific testing. It is highly depending on where the client machine and Azure DC are. 
+Latency test needs to be conducted in a specific setting. It is highly depending on where the client machine and Azure DC are. 
+
+To conduct a latency test, here are a few check list
+- choose an Azure region closing to the service calling into Azure TTS. 
+- make sure reuse http connection or synthesizer object in SDK
+- try multiple times to calculate average, percentile latency numbers. 
