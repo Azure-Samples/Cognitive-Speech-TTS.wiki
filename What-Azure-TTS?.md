@@ -14,7 +14,7 @@ There are two major quality metrics for TTS.
 
 Overall our metrics on naturalness and intelligibility are highly competitive.
 
-The quality also speaks for itself.  We have multiple partners in 1st and 3rd party chosen to use Azure TTS. See more on - [[Where can I see the demo or app using cognitive TTS service?]]
+The quality also speaks for itself.  We have multiple partners in 1st and 3rd party chosen to use Azure TTS. See more on - [[Where can I see the demo or app using Azure TTS service?]]
 
 
 
