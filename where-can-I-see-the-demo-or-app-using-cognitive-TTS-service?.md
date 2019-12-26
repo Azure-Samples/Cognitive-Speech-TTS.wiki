@@ -2,14 +2,17 @@ Here we list the application that uses Azure TTS. Welcome developers to submit y
 
 ## Microsoft Edge:  use Azure TTS including Neural TTS for reading web page aloud
 https://www.microsoftedgeinsider.com/en-us/download?form=MI13E8&OCID=MI13E8
+
 Demo: [[https://www.youtube.com/watch?v=j5nR4eCSMBs]]
 
 ## Microsoft Immersive Reader: use Azure TTS to read out text for education scenario 
 https://azure.microsoft.com/en-us/services/cognitive-services/immersive-reader/
+
 Demo: [[https://www.youtube.com/watch?v=wHJJCLV-DNg]]
 
 ## Microsoft Outlook: play your emails
 https://techcommunity.microsoft.com/t5/Outlook-Blog/Play-My-Emails-in-Outlook-and-get-time-back-in-your-day/ba-p/930243
+
 Demo: [[https://www.youtube.com/watch?v=t5orkIk0Vj4]]
 
 ## Cheetah Mobile Translator
@@ -18,7 +21,8 @@ https://venturebeat.com/2019/05/06/cheetah-mobile-unveils-international-version-
 ``
 CM Translator is powered by AI technology from Microsoft Azure Cognitive Services, including machine translation and neural TTS capabilities, as well as Automatic Speech Recognition from OrionStar.
 ``
-[[https://www.youtube.com/watch?v=aMksXITBntA]] 
+
+Demo: [[https://www.youtube.com/watch?v=aMksXITBntA]] 
 
 ## XiaoMi Translator 
 https://www.lowyat.net/2018/161928/xiaomi-konjac-ai-translator-powered-by-microsoft/
@@ -26,4 +30,5 @@ https://www.lowyat.net/2018/161928/xiaomi-konjac-ai-translator-powered-by-micros
 ``
 According to the official website, the AI Translator features speech, natural language, and machine translation modules powered by Microsoft alongside self-learning capability that helps the device improve its translation results over time.
 ``
+
 Demo: [[https://www.youtube.com/watch?v=8_aB1-Awxz4]]
