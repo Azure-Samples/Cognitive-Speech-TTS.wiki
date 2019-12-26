@@ -1,5 +1,6 @@
 Here we list the application that uses Azure TTS. Welcome developers to submit your app! We will list it here. 
 
+# Microsoft Products
 ## Microsoft Edge:  use Azure TTS including Neural TTS for reading web page aloud
 https://www.microsoftedgeinsider.com/en-us/download?form=MI13E8&OCID=MI13E8
 
@@ -15,6 +16,10 @@ https://techcommunity.microsoft.com/t5/Outlook-Blog/Play-My-Emails-in-Outlook-an
 
 Demo: [[https://www.youtube.com/watch?v=t5orkIk0Vj4]]
 
+## Microsoft Bing Voice Search: enhanced neural TTS for Bing voice search
+https://www.seroundtable.com/bing-search-update-27320.html
+
+# Partner Products
 ## Cheetah Mobile Translator
 https://venturebeat.com/2019/05/06/cheetah-mobile-unveils-international-version-of-cm-translator/
 
