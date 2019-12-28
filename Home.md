@@ -15,7 +15,7 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 - [[How Neural TTS works]]
 - [[Where can I see the demo or app using Azure TTS service?]]
 - [[Cloud vs Edge TTS]]
-- [[Typical Scenario]]
+- [[Typical TTS Scenario]]
 
 # Technical HowTos 
 - [[How to deploy TTS containers]]
