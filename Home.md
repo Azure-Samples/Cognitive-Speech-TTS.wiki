@@ -7,7 +7,7 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 * [[2019.12 updates]]
 * [[2019.11 updates]]
 * [[2019.05 updates]]
-* [[2019.01 updates]]
+* [[2018.12 updates]]
 * [[2018.09 updates]]
 
 # FAQs
