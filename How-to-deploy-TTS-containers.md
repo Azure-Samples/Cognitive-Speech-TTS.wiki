@@ -7,7 +7,7 @@ In a real production environment, usually you need to have a [container orchestr
 If your company already has infrastructure to run k8s and deploy containers, skip to step 3 and 4. 
 
 # Step 1: install k8s
-there are many ways to do it. Here are a few links:
+There are many ways to do it. Here are a few links:
 - Ubuntu K8s: https://ubuntu.com/kubernetes/install
 - Azure stack:  it is possibly to run k8s on Azure stack using [aksengine](https://github.com/Azure/aks-engine)
 
