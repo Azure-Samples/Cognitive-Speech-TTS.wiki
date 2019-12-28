@@ -6,9 +6,6 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 * [[2020.01 updates]]
 * [[2019.12 updates]]
 
-# Technology
-[[Neural TTS]]
-
 # FAQs
 - [[What Azure TTS?]]
 - [[Where can I see the demo or app using Azure TTS service?]]
@@ -25,6 +22,7 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 - [[How to use cognitive service TTS SR in IVR]]
 - [[How to reduce HTTP call latency to TTS service]]
 - [[How to choose different audio output format]]
+- [[How Neural TTS works]]
 
 # How to get support
 - open a [github issue](https://github.com/Azure-Samples/Cognitive-Speech-TTS/issues) for programming issues
