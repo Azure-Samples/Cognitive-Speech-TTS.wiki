@@ -13,6 +13,7 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 - [[Cloud vs Edge TTS]]
 
 # Technical HowTos 
+- [[How to deploy TTS containers]]
 - [[How to increase TTS request limits?]]
 - [[How to add client connection ID for debugging purpose]]
 - [[How to get word time stamp events using Azure TTS]]
