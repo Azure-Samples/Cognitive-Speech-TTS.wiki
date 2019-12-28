@@ -1,4 +1,4 @@
-The TTS service supports various audio format. The full list is described [Audio format](The audio format could vary in the bitrate and also streaming vs non-streaming.)
+The TTS service supports various audio format. The full list is described [Audio format](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/rest-text-to-speech#audio-outputs)
 
 # Set the audio format using REST
 You can do that as the doc, using a HTTP header to specify the format string. 
