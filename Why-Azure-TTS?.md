@@ -4,6 +4,7 @@ Overall Azure TTS is very suitable for various text to speech scenario.
 - It has leading language coverage.
 - It is highly intelligible across all locales which is essential for translation 
 - In some locales, we have applied latest neural technology update, so the naturalness is also great. We are keeping expansion onto more locales in coming months. 
+- It offers customization voice to create best-in-class and unique voice for a brand. 
 
 Azure TTS uses latest neural TTS innovations like sequence to sequence neural acoustic models and neural vocoders.
 
