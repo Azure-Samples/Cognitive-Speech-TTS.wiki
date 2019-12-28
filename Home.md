@@ -8,8 +8,8 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 
 # FAQs
 - [[What Azure TTS?]]
+- [[How Neural TTS works]]
 - [[Where can I see the demo or app using Azure TTS service?]]
-- [[What is the latency of calling Azure TTS]]
 - [[Cloud vs Edge TTS]]
 
 # Technical HowTos 
@@ -22,7 +22,7 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 - [[How to use cognitive service TTS SR in IVR]]
 - [[How to reduce HTTP call latency to TTS service]]
 - [[How to choose different audio output format]]
-- [[How Neural TTS works]]
+- [[What is the latency of calling Azure TTS]]
 
 # How to get support
 - open a [github issue](https://github.com/Azure-Samples/Cognitive-Speech-TTS/issues) for programming issues
