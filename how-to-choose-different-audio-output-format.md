@@ -1,4 +1,21 @@
-The TTS service supports various audio format. The audio format could vary in the bitrate and also streaming vs non-streaming.
+The TTS service supports various audio format. The full list is described [Audio format](The audio format could vary in the bitrate and also streaming vs non-streaming.)
+
+# Set the audio format using REST
+You can do that as the doc, using a HTTP header to specify the format string. 
+
+# Set the audio format using SDK. 
+
+A sample code is [here](https://github.com/Azure-Samples/cognitive-services-speech-sdk/blob/1d1b13a7ab154cb884c9db1be3f22a0a8a876301/samples/csharp/sharedcontent/console/speech_synthesis_samples.cs)
+
+> 
+           // Sets the synthesis output format.
+            // The full list of supported format can be found here:
+            // https://docs.microsoft.com/azure/cognitive-services/speech-service/rest-text-to-speech#audio-outputs
+            config.SetSpeechSynthesisOutputFormat(SpeechSynthesisOutputFormat.Audio16Khz32KBitRateMonoMp3);
+
+
+# Streaming vs non Streaming
+The audio format could vary in the bitrate and also streaming vs non-streaming.
 
 In streaming mode, the service will send the first audio bytes as soon as possible. the client can start to render when it caches enough data to render. This can reduce user percieved latency siganificantly. While in non streaming mode,  the service will send all audio data until it finishes synthesizing. 
 
