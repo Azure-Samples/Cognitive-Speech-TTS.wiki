@@ -2,15 +2,7 @@
 
 This wiki lists some tips of using Azure TTS service. Here you can find some common asked questions, technical howtos and the release update notes for the new features. It is maintained by the Azure TTS engineering team and is meant to be supplement for the [official Azure speech documentation](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/text-to-speech). 
 
-# Azure TTS Update Notes
-* [[2020.01 updates]]
-* [[2019.12 updates]]
-* [[2019.11 updates]]
-* [[2019.05 updates]]
-* [[2018.12 updates]]
-* [[2018.09 updates]]
-
-# Overall Introduction 
+# Introduction 
 - [[Why Azure TTS?]]
 - [[How Neural TTS works]]
 - [[Where can I see the demo or app using Azure TTS service?]]
@@ -33,5 +25,13 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 - open a [github issue](https://github.com/Azure-Samples/Cognitive-Speech-TTS/issues) for programming issues
 - post on [stackoverflow](https://stackoverflow.com/questions/tagged/microsoft-cognitive+speech)
 - open [Azure ticket](https://docs.microsoft.com/en-us/azure/azure-supportability/how-to-create-azure-support-request) to investigate subscription specific issues. 
+
+# Azure TTS Update Notes
+* [[2020.01 updates]]
+* [[2019.12 updates]]
+* [[2019.11 updates]]
+* [[2019.05 updates]]
+* [[2018.12 updates]]
+* [[2018.09 updates]]
 
 If you have more questions or issues, please feel free to open issues. We will review and follow up. 
