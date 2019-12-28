@@ -16,7 +16,7 @@ Here are some useful docs:
 https://www.digitalocean.com/community/tutorials/how-to-install-software-on-kubernetes-clusters-with-the-helm-package-manager
 
 # Step 3: install TTS containers
-To run speech containers in best performance, it is recommended to allocate K8S node with equal or higher configuration on what we uses in Azure cloud.
+To run speech containers in best performance, it is recommended to allocate K8S node with equal or higher configuration than what we uses in Azure cloud.
 
 After node is setup , it should be staightforward to deploy Pods if step 2 is ok. 
 You can set the # of PODs for the containers to run and scale. 
