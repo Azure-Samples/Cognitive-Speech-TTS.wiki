@@ -1,5 +1,5 @@
 # Production
-Neural TTS is the latest breakthrough of text to speech technology. Microsoft first released [Neural TTS](https://azure.microsoft.com/es-es/blog/microsoft-s-new-neural-text-to-speech-service-helps-machines-speak-like-people/) based production service in 2018.9. After that, we are keeping the refinement on the quality and performance of the service. We are adding more feature support like style voice, more SSML support.  We are also expanding neural TTS to more locales. 
+Neural TTS is the latest breakthrough of text to speech technology. We first released [Neural TTS](https://azure.microsoft.com/es-es/blog/microsoft-s-new-neural-text-to-speech-service-helps-machines-speak-like-people/) based production service in 2018.9. After that, we are keeping the refinement on the quality and performance of the service. We are adding more feature support like style voice, more SSML support.  We are also expanding neural TTS to more locales. 
 
 
 # Research 
