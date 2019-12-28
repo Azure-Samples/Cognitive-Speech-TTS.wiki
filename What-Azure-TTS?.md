@@ -6,15 +6,14 @@ Overall Azure TTS is very suitable for various text to speech scenario.
 - In some locales, we have applied latest neural technology update, so the naturalness is also great. We are keeping expansion onto more locales in coming months. 
 
 Azure TTS uses latest neural TTS innovations like sequence to sequence neural acoustic models and neural vocoders.
-We are spending a lot of investment to polish the voices to make it best in class quality. 
 
 There are two major quality metrics for TTS.  
 - Naturalness: how the voice compare to human speech.  We use MOS = mean opinion score to measure TTS naturalness
 - Intelligibility: whether the readout is understandable to human. We use multiple judges to give the judgements.
 
-Overall our metrics on naturalness and intelligibility are highly competitive.
+Overall the metrics on naturalness and intelligibility are highly competitive.
 
-The quality also speaks for itself.  We have multiple partners in 1st and 3rd party chosen to use Azure TTS. See more on - [[Where can I see the demo or app using Azure TTS service?]]
+The quality also speaks for itself.  There are multiple partners in 1st and 3rd party chosen to use Azure TTS. See more on - [[Where can I see the demo or app using Azure TTS service?]]
 
 
 
