@@ -6,6 +6,9 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 * [[2020.01 updates]]
 * [[2019.12 updates]]
 
+# Technology
+[[Neural TTS]]
+
 # FAQs
 - [[What Azure TTS?]]
 - [[Where can I see the demo or app using Azure TTS service?]]
