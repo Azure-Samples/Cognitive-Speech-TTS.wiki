@@ -11,7 +11,7 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 * [[2018.09 updates]]
 
 # FAQs
-- [[What Azure TTS?]]
+- [[Why Azure TTS?]]
 - [[How Neural TTS works]]
 - [[Where can I see the demo or app using Azure TTS service?]]
 - [[Cloud vs Edge TTS]]
