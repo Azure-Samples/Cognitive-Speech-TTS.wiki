@@ -1,6 +1,6 @@
 With SSML, developer can have some control on speech synthesis output such as rate, pitch, volume, prosody, pronunciations.  For non developer, [audio content generation](https://speech.microsoft.com/audiocontentcreation) tool provides a way to modify speech synthesis output with a GUI. 
 
-For full SSML document, please see [SSML document](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/speech-synthesis-markup). Here we provide some more common samples to use SSML features supported by Azure TTS. 
+For full SSML document, please see [SSML document](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/speech-synthesis-markup). Here we provide some more samples to use SSML features supported by Azure TTS. 
 
 
 # Use SSML audio
