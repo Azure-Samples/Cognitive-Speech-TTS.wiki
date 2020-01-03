@@ -12,6 +12,17 @@ There are two options:
 - Use [immersive reading SDK ](https://docs.microsoft.com/en-us/azure/cognitive-services/immersive-reader/overview) which uses Azure TTS underline. 
 
 # Audio Content Generation 
+TTS can be used to turn a long article or even book into audio files. 
+To do it, one can try below method.  
+- [[How to synthesize long sentences to a single audio file]]
+
 # Connected Car
+In car scenario, normally TTS still needs to work when disconnected.
+So it is desired to have a hybrid design which can 
+- use online TTS when there is connection 
+- fallback to a device voice in the same voice talent when disconnected. 
+
 # Accessibility 
+Windows 10 OS provides more than 40+ locales TTS for accessibility scenario. 
+It can be invoked using [WinRT Speech API](https://docs.microsoft.com/en-us/uwp/api/Windows.Media.SpeechSynthesis)
 
