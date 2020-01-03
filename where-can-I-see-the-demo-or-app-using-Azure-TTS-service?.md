@@ -37,3 +37,9 @@ According to the official website, the AI Translator features speech, natural la
 ``
 
 Demo: [[https://www.youtube.com/watch?v=8_aB1-Awxz4]]
+
+## XiaoMi 9 - Custom Neural Voice
+Azure speech powers XiaoMi 9 with a customized neural voice 
+https://tech.ifeng.com/c/7l0W4mUzjpX
+
+Demo: https://www.youtube.com/watch?v=4UocwJtrTIU
