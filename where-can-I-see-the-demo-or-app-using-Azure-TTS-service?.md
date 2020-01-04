@@ -67,3 +67,6 @@ https://tech.sina.com.cn/it/2019-10-19/doc-iicezzrr3252975.shtml
 
 ## Ting Ting Mini-Program: Listen to the wechat article
 https://zhuanlan.zhihu.com/p/64668312
+
+## San Lian: popular writer reads his own article with custom neural voice 
+Demo: http://www.sohu.com/a/343369083_181341
