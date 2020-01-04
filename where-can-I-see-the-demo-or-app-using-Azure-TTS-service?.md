@@ -1,4 +1,4 @@
-Here we list the application that uses Azure TTS. Welcome developers to submit your app! We will list it here. 
+Here we list some of the applications that uses Azure TTS. Welcome developers to submit your app! We will list it here. 
 
 # Microsoft Products
 ## Microsoft HoloLens 2: The magic of AI neural TTS and holograms at Microsoft Inspire 2019
