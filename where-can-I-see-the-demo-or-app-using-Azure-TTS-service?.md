@@ -74,3 +74,7 @@ https://zhuanlan.zhihu.com/p/64668312
 
 ## San Lian: popular writer reads his own article with custom neural voice 
 http://www.sohu.com/a/343369083_181341
+
+## CCTV: Singing photo with Microsoft Xiaoxiao Neural Voices
+http://www.sohu.com/a/293278750_181341
+ 
