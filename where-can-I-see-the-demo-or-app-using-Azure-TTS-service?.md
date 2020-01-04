@@ -16,6 +16,12 @@ https://azure.microsoft.com/en-us/services/cognitive-services/immersive-reader/
 
 Demo: [[https://www.youtube.com/watch?v=wHJJCLV-DNg]]
 
+## Microsoft Office: proof reading your text by reading it aloud
+Make Microsoft Office speak or read aloud
+
+Demo: https://www.youtube.com/watch?v=ZenOzF8yaWM
+
+
 ## Microsoft Outlook: play your emails
 https://techcommunity.microsoft.com/t5/Outlook-Blog/Play-My-Emails-in-Outlook-and-get-time-back-in-your-day/ba-p/930243
 
@@ -26,6 +32,10 @@ https://www.seroundtable.com/bing-search-update-27320.html
 
 Demo: https://www.youtube.com/watch?v=ljhyrFrYNPc&feature=youtu.be
 
+## Windows 10: Narrator 
+Essential tool to read out the screen content. 
+
+Demo: https://www.youtube.com/watch?v=SMhtY20Zcig
 
 # Partner Products
 ## Cheetah Mobile Translator
