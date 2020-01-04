@@ -24,6 +24,9 @@ Demo: [[https://www.youtube.com/watch?v=t5orkIk0Vj4]]
 ## Microsoft Bing Voice Search: enhanced neural TTS for Bing voice search
 https://www.seroundtable.com/bing-search-update-27320.html
 
+Demo: https://www.youtube.com/watch?v=ljhyrFrYNPc&feature=youtu.be
+
+
 # Partner Products
 ## Cheetah Mobile Translator
 https://venturebeat.com/2019/05/06/cheetah-mobile-unveils-international-version-of-cm-translator/
