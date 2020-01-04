@@ -2,7 +2,7 @@ Here we list the application that uses Azure TTS. Welcome developers to submit y
 
 # Microsoft Products
 ## Microsoft HoloLens 2: The magic of AI neural TTS and holograms at Microsoft Inspire 2019
-Use custom neural voice with the hologram to speak another language. 
+Use custom neural voice with the hologram to speak another language. https://www.techiexpert.com/microsofts-ai-hologram-can-speak-fluently-in-any-language/
 
 Demo: https://www.youtube.com/watch?v=auJJrHgG9Mc
 
