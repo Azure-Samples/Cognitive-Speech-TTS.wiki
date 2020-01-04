@@ -38,6 +38,10 @@ Essential tool to read out the screen content.
 Demo: https://www.youtube.com/watch?v=SMhtY20Zcig
 
 # Partner Products
+## Swisscom TV Box Voice Assistant
+
+Demo: https://www.youtube.com/watch?v=dyfJKm9MBcQ
+
 ## Cheetah Mobile Translator
 https://venturebeat.com/2019/05/06/cheetah-mobile-unveils-international-version-of-cm-translator/
 
@@ -61,10 +65,6 @@ Azure speech powers XiaoMi 9 with a customized neural voice
 https://tech.ifeng.com/c/7l0W4mUzjpX
 
 Demo: https://www.youtube.com/watch?v=4UocwJtrTIU
-
-## Swisscom TV Box Voice Assistant:
-
-Demo: https://www.youtube.com/watch?v=dyfJKm9MBcQ
 
 ## Hong Dan Dan: Customer Neural Voice for blind people to listen to audio book
 https://tech.sina.com.cn/it/2019-10-19/doc-iicezzrr3252975.shtml
