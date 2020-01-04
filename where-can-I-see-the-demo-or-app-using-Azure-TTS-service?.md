@@ -38,6 +38,17 @@ Essential tool to read out the screen content.
 Demo: https://www.youtube.com/watch?v=SMhtY20Zcig
 
 # Partner Products
+## 247 Call center: call center IVR bots
+
+``
+First Enterprise Telephony Deployment Of DNN
+[24]7 has exclusive access to Microsoft DNN technology
+Speech models are tuned on 10 billion utterances per year (Xbox, Bing, and Cortana/Windows phone consumers)
+Significant technology shift after 30 years of a GMM/HMM worl
+``
+
+https://studio.tellme.com/
+
 ## Swisscom TV Box Voice Assistant
 
 Demo: https://www.youtube.com/watch?v=dyfJKm9MBcQ
