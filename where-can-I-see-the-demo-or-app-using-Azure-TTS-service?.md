@@ -37,6 +37,12 @@ Essential tool to read out the screen content.
 
 Demo: https://www.youtube.com/watch?v=SMhtY20Zcig
 
+## Office Ting Ting Mini-Program: Listen to the wechat article
+https://zhuanlan.zhihu.com/p/64668312
+
+Demo: https://www.bilibili.com/video/av28984548/
+
+
 # Partner Products
 ## 247 Call center: call center IVR bots
 
@@ -80,12 +86,11 @@ Demo: https://www.youtube.com/watch?v=4UocwJtrTIU
 ## Hong Dan Dan: Custom Neural Voice for blind people to listen to audio book
 https://tech.sina.com.cn/it/2019-10-19/doc-iicezzrr3252975.shtml
 
-## Ting Ting Mini-Program: Listen to the wechat article
-https://zhuanlan.zhihu.com/p/64668312
-
 ## San Lian: popular writer reads his own article with custom neural voice 
 http://www.sohu.com/a/343369083_181341
 
 ## CCTV: Singing photo with Microsoft Xiaoxiao Neural Voice and Custom Neural Voice for Kang Hui, the famous news anchor. 
 http://www.sohu.com/a/293278750_181341
+
+Demo: https://www.youtube.com/watch?v=KvVlyAEcsMU
  
