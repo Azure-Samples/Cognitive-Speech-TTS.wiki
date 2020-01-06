@@ -83,14 +83,14 @@ https://tech.ifeng.com/c/7l0W4mUzjpX
 
 Demo: https://www.youtube.com/watch?v=4UocwJtrTIU
 
+## CCTV: Singing photo with Microsoft Xiaoxiao Neural Voice and Custom Neural Voice for Kang Hui, the famous news anchor. 
+http://www.sohu.com/a/293278750_181341
+
+Demo: https://www.youtube.com/watch?v=KvVlyAEcsMU
+
 ## Hong Dan Dan: Custom Neural Voice for blind people to listen to audio book
 https://tech.sina.com.cn/it/2019-10-19/doc-iicezzrr3252975.shtml
 
 ## San Lian: popular writer reads his own article with custom neural voice 
 http://www.sohu.com/a/343369083_181341
-
-## CCTV: Singing photo with Microsoft Xiaoxiao Neural Voice and Custom Neural Voice for Kang Hui, the famous news anchor. 
-http://www.sohu.com/a/293278750_181341
-
-Demo: https://www.youtube.com/watch?v=KvVlyAEcsMU
  
