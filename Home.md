@@ -12,7 +12,7 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 # Technical HowTos 
 - [[How to deploy TTS containers]]
 - [[How to increase TTS request limits?]]
-- [[How to add client connection ID for debugging purpose]]
+- [[How to get request ID for debugging purpose]]
 - [[How to get word time stamp events using Azure TTS]]
 - [[How to use SSML]]
 - [[How to synthesize long sentences to a single audio file]]

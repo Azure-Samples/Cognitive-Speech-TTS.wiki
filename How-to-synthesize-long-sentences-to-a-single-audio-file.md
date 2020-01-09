@@ -11,4 +11,4 @@ Firstly, create an `audioConfig` using `AudioConfig.FromWavFileOutput`, based on
 Then call `speak` method many times with shorter sentences, the generated audio for multi speaks will be saved in a single audio file.
 
 The C# sample code [here](https://github.com/Azure-Samples/cognitive-services-speech-sdk/blob/master/samples/csharp/sharedcontent/console/speech_synthesis_samples.cs#L210).
-Other language samples are also available in [the sample repo](https://github.com/Azure-Samples/cognitive-services-speech-sdk)。
+Other language samples are also available in [the sample repo](https://github.com/Azure-Samples/cognitive-services-speech-sdk).
