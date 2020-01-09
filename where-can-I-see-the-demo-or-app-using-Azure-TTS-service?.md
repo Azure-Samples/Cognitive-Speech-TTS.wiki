@@ -97,5 +97,5 @@ http://www.sohu.com/a/343369083_181341 (Chinese)
 ## Wu Han 12345: Intelligent Customer Service in Chinese over the phone 
 http://www.ccmw.net/article/121125.html (Chinese)
 
-Demo: use your phone to call 027-12345, select 市长热线, 智能客服, then you can talk to the bot,  issue a ticket using Chinese.  The system will recognize using Azure SR, go through a bot and then respond with Azure TTS. It uses [MRCP](How-to-use-cognitive-service-TTS-SR-in-IVR) protocol to connect the SR and TTS with traditional telephony system. 
+Demo: use your phone to call 027-12345, select 市长热线, 智能客服, then you can talk to the bot,  issue a ticket using Chinese.  The system will recognize using Azure SR, go through a bot and then respond with Azure TTS. It uses [MRCP](How-to-use-cognitive-service-TTS-SR-in-IVR) protocol to connect the Azure SR and TTS containers with traditional telephony system. 
  
