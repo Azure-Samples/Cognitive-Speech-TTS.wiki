@@ -79,23 +79,23 @@ Demo: [[https://www.youtube.com/watch?v=8_aB1-Awxz4]]
 
 ## XiaoMi 9 - Custom Neural Voice with celebrity 
 Azure speech powers XiaoMi 9 with a customized neural voice 
-https://tech.ifeng.com/c/7l0W4mUzjpX
+https://tech.ifeng.com/c/7l0W4mUzjpX (Chinese)
 
 Demo: https://www.youtube.com/watch?v=4UocwJtrTIU
 
 ## CCTV: Singing photo with Microsoft Xiaoxiao Neural Voice and Custom Neural Voice for Kang Hui, the famous news anchor. 
-http://www.sohu.com/a/293278750_181341
+http://www.sohu.com/a/293278750_181341 (Chinese)
 
 Demo: https://www.youtube.com/watch?v=KvVlyAEcsMU
 
 ## Hong Dan Dan: Custom Neural Voice for blind people to listen to audio book
-https://tech.sina.com.cn/it/2019-10-19/doc-iicezzrr3252975.shtml
+https://tech.sina.com.cn/it/2019-10-19/doc-iicezzrr3252975.shtml (Chinese)
 
 ## San Lian: popular writer reads his own article with custom neural voice 
-http://www.sohu.com/a/343369083_181341
+http://www.sohu.com/a/343369083_181341 (Chinese)
 
-## Wu Han 12345: Intelligent Customer Service in Chinese
-http://www.ccmw.net/article/121125.html
+## Wu Han 12345: Intelligent Customer Service in Chinese over the phone 
+http://www.ccmw.net/article/121125.html (Chinese)
 
 Demo: use your phone to call 027-12345, select 市长热线, 智能客服, then you can talk to the bot,  issue a ticket using Chinese.  The system will recognize using Azure SR, go through a bot and then respond with Azure TTS. It uses [MRCP](How-to-use-cognitive-service-TTS-SR-in-IVR)protocol to connect the SR and TTS with traditional telephony system. 
  
