@@ -93,4 +93,9 @@ https://tech.sina.com.cn/it/2019-10-19/doc-iicezzrr3252975.shtml
 
 ## San Lian: popular writer reads his own article with custom neural voice 
 http://www.sohu.com/a/343369083_181341
+
+## Wu Han 12345: Intelligent Customer Service in Chinese
+http://www.ccmw.net/article/121125.html
+
+Demo: call 027-12345, select 市长热线, 智能客服, then you can talk to the bot,  issue a ticket using Chinese.  The system will recognize using Azure SR, go through a bot and then respond with Azure TTS. 
  
