@@ -20,6 +20,7 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 - [[How to reduce HTTP call latency to TTS service]]
 - [[How to choose different audio output format]]
 - [[What is the latency of calling Azure TTS]]
+- [[The best practice to call TTS service in server scenario]]
 
 # How to get support
 - open a [github issue](https://github.com/Azure-Samples/Cognitive-Speech-TTS/issues) for programming issues
