@@ -28,6 +28,7 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 - open [Azure ticket](https://docs.microsoft.com/en-us/azure/azure-supportability/how-to-create-azure-support-request) to investigate subscription specific issues. 
 
 # Azure TTS Update Notes
+* [[2020.02 updates]]
 * [[2020.01 updates]]
 * [[2019.12 updates]]
 * [[2019.11 updates]]
