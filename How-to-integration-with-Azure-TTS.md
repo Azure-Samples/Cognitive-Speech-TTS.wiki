@@ -10,6 +10,10 @@ In general, it is better to keep the region close to minimize latency.
 
 # What is the audio encoding format?
 To minimize latency or bandwidth, a streaming and compressed format is recommended. 
+[[how-to-choose-different-audio-output-format]] 
 
+# How to debug issues
+we recommend to add trace ID for each request. so it is good to debug an issue later
+[[How to get request ID for debugging purpose]]
  
 
