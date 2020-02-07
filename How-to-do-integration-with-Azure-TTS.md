@@ -20,11 +20,11 @@ To minimize latency or bandwidth, a streaming and compressed format is recommend
 [[how-to-choose-different-audio-output-format]] 
 
 # How to debug issues
-We recommend to add trace ID for each request. so it is good to debug an issue later
+We recommend to add trace ID for each request. so it is good to debug an issue later.
 
 [[How to get request ID for debugging purpose]]
  
 # How to scale the service to meet the SLA.
-In general, if you have higher demand for request per second than default.  Engage the Azure support or your Azure contacts, we will respond quickly 
+In general, if you have higher demand for request per second than default, engage the Azure support or your Azure contacts, we will respond quickly.
 
 [[How to increase TTS request limits?]]
