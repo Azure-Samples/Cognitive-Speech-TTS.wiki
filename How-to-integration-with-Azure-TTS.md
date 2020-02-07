@@ -25,6 +25,6 @@ We recommend to add trace ID for each request. so it is good to debug an issue l
 [[How to get request ID for debugging purpose]]
  
 # How to scale the service to meet the SLA.
-In general, if you have higher demand for request per second than default.  Engage the Azure support, we will respond quickly 
+In general, if you have higher demand for request per second than default.  Engage the Azure support or your Azure contacts, we will respond quickly 
 
 [[How to increase TTS request limits?]]
