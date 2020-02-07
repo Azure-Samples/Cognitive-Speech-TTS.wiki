@@ -26,12 +26,18 @@ Streaming format:
 *    audio-16khz-128kbitrate-mono-mp3
 *    audio-16khz-64kbitrate-mono-mp3
 *    audio-16khz-32kbitrate-mono-mp3
+*    audio-24khz-160kbitrate-mono-mp3
+*    audio-24khz-96kbitrate-mono-mp3
+*    audio-24khz-48kbitrate-mono-mp3
+*    ogg-24khz-16bit-mono-opus
 
 the truesilk format needs to be decoded using silk codec.  we will publish samples later. 
 
 Non streaming format:
 *    riff-16khz-16bit-mono-pcm
 *    riff-8khz-8bit-mono-mulaw
+
+Full list is here https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/rest-text-to-speech
 
 If you want more format to be supported, feel free to open issues to track!
 
