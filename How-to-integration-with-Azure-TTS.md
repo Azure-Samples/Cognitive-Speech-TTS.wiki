@@ -1,4 +1,4 @@
-The overall architecture is important to ensure good end to end experience like latency, reliability etc. 
+The overall architecture is important to ensure good end to end experience like latency, reliability, scale etc. 
 
 # What is the caller of TTS Service?
 It could be from client or a service. For service, it could be an integrated service like direct line speech or a 3rd party application service.
@@ -20,8 +20,10 @@ To minimize latency or bandwidth, a streaming and compressed format is recommend
 [[how-to-choose-different-audio-output-format]] 
 
 # How to debug issues
-we recommend to add trace ID for each request. so it is good to debug an issue later
+We recommend to add trace ID for each request. so it is good to debug an issue later
 
 [[How to get request ID for debugging purpose]]
  
-
+# How to scale the service to meet the SLA.
+In general, if you have higher demand for request per second.  Engage the Azure support, we will respond quickly 
+[[How to increase TTS request limits?]]
