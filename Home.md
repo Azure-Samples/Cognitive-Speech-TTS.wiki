@@ -10,7 +10,7 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 - [[Typical TTS Scenario]]
 
 # Technical HowTos 
-- [[How to integration with Azure TTS]]
+- [[How to do integration with Azure TTS]]
 - [[How to deploy TTS containers]]
 - [[How to increase TTS request limits?]]
 - [[How to get request ID for debugging purpose]]
