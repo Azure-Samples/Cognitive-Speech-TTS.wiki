@@ -10,4 +10,14 @@ A simple test case is to invoke TTS service with long enough time to see there a
 
 Sample:  https://github.com/Azure-Samples/Cognitive-Speech-TTS/tree/master/Samples-Http/NETCore
 
+Please make sure you are using a S0 (no free key) to run stress test. 
+
+# concurrency stress test
+If above long time stress pass, one can move to stress test with multiple threads. The basic idea is the same as above but you can create multiple clients that call the service in parallel.  
+
+To best simulate the real traffic, estimate the concurrent thread your target scenario need to be at.
+Then contact with us before doing such stress as we might need to setup capacity if your traffic is too high. 
+
+Then doing such concurrency stress test,  ramp up the traffic slowly with from small to big number of thread so the service auto scale can handle it. 
+
 
