@@ -23,6 +23,7 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 - [[What is the latency of calling Azure TTS]]
 - [[The best practice to call TTS service in server scenario]]
 - [[How to onboard custom neural voices]]
+- [[How to do stress test]]
 
 
 # How to get support
