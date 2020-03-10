@@ -26,8 +26,8 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 - [[How to do stress test]]
 
 # Community Contributions
-- [Call Azure TTS on command line](https://github.com/pviotti/sayit)
-- [Call Azure TTS from powershell](https://dev.to/expertsinside/using-powershell-and-azure-cognitive-services-to-convert-text-to-speech-3cc?WT.mc_id=link-twitter-jeliknes)
+- (external) <a href="https://github.com/pviotti/sayit" target="_blank">Call Azure TTS on command line</a>
+- (external) <a href="https://dev.to/expertsinside/using-powershell-and-azure-cognitive-services-to-convert-text-to-speech-3cc?WT.mc_id=link-twitter-jeliknes" target="_blank">Call Azure TTS from powershell</a>
 
 # How to get support
 - open a [github issue](https://github.com/Azure-Samples/Cognitive-Speech-TTS/issues) for programming issues
