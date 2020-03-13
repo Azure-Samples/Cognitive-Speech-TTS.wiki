@@ -18,7 +18,7 @@ For customer voice, currently the endpoint to call needs to have the custom voic
 
 https://docs.microsoft.com/bs-latn-ba/azure/cognitive-services/speech-service/regions#custom-voices
 
-to access multiple voice in the SSML, the endpoint also need to have multiple deployment IDs. 
+to access multiple custom voice in the SSML like above,  the endpoint also need to have multiple deployment IDs. 
 
 https://eastasia.voice.speech.microsoft.com/cognitiveservices/v1?deploymentId=id1&&deploymentId=id2&&deploymentId=id3
 
