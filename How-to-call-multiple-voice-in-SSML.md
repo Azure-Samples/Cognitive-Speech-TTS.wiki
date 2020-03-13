@@ -25,5 +25,5 @@ To access multiple custom voice in the SSML like above,  the endpoint also needs
 
 https://eastasia.voice.speech.microsoft.com/cognitiveservices/v1?deploymentId=c30728d-31f9-49bc-8bc6-cc8cf5a99d11&deploymentId=c30728d-31f9-49bc-8bc6-cc8cf5a99d12&deploymentId=c30728d-31f9-49bc-8bc6-cc8cf5a99d13
 
-If there are too many voices to put into the URL,  it is recommended to have some code to construct the URL dynamically based on the SSML content. 
+If there are too many voices (more than 10) to put into the URL,  it is recommended to have some code to construct the URL dynamically based on the SSML content. 
 
