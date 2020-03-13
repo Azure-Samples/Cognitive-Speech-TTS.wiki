@@ -1,6 +1,6 @@
 Customer may want to use multiple voices in one SSML to deliver some interesting experiences like role play story telling. Azure TTS support combing multiple voices with SSML. 
 
-# Multiple standard voices
+# Multiple Standard Voices
 
 To use multiple standard voices, one should have SSML composed to refer to the voices to be used. 
 
@@ -16,7 +16,7 @@ To use multiple standard voices, one should have SSML composed to refer to the v
 
 then everything is the same like SSML with single voice. 
 
-# Multiple custom voices
+# Multiple Custom Voices
 For customer voice, currently the custom endpoint needs to have the custom voice deployment id.
 Refer to: 
 https://docs.microsoft.com/bs-latn-ba/azure/cognitive-services/speech-service/regions#custom-voices
