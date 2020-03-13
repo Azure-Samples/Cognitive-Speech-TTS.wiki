@@ -51,6 +51,9 @@ With the following SSML:
     </voice>
 </speak> 
 ```
+All endpoints need to be in the same subscription, voices can be in different languages.
+
+All `deploymentId` must be valid. Any invalid ID will fail the request.
 
 If there are too many voices (more than 10) to put into the URL,  it is recommended to have some code to construct the URL dynamically based on the SSML content. 
 
