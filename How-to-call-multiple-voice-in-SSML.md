@@ -20,7 +20,8 @@ then everything is the same like SSML with single voice.
 # Multiple Custom Voices
 For custom voice, currently the custom endpoint needs to have the custom voice deployment id.
 Refer to: 
-https://docs.microsoft.com/bs-latn-ba/azure/cognitive-services/speech-service/regions#custom-voices
+
+https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/regions#custom-voices
 
 To access multiple custom voices in the SSML like above, each voice need to be deployed into their own endpoint. Then use multiple `deploymentId` parameter in endpoint URL to specify the voices needed.
 
