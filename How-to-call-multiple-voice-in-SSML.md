@@ -1,5 +1,8 @@
-# Standard voice
-customer may want to use multiple voice in one SSML. To do that,  here is an example:
+Customer may want to use multiple voiced in one SSML. Azure TTS support combing multiple voice with SSML. 
+
+# Multiple standard voices
+
+To use multiple standard voices, one should have SSML composed to refer to the voices to be used. 
 
 `` 
 <speak version="1.0" xmlns="https://www.w3.org/2001/10/synthesis" xml:lang="en-US">
@@ -11,16 +14,16 @@ customer may want to use multiple voice in one SSML. To do that,  here is an exa
     </voice>
 </speak> ``
 
-then everything is the same like SSML with single voice
+then everything is the same like SSML with single voice. 
 
-# Custom voice
-For customer voice, currently the endpoint to call needs to have the custom voice deployment id.
-
+# Multiple custom voices
+For customer voice, currently the custom endpoint needs to have the custom voice deployment id.
+Refer to: 
 https://docs.microsoft.com/bs-latn-ba/azure/cognitive-services/speech-service/regions#custom-voices
 
-to access multiple custom voice in the SSML like above,  the endpoint also need to have multiple deployment IDs. 
+To access multiple custom voice in the SSML like above,  the endpoint also needs to have multiple deployment IDs. 
 
-https://eastasia.voice.speech.microsoft.com/cognitiveservices/v1?deploymentId=id1&&deploymentId=id2&&deploymentId=id3
+https://eastasia.voice.speech.microsoft.com/cognitiveservices/v1?deploymentId=c30728d-31f9-49bc-8bc6-cc8cf5a99d11&deploymentId=c30728d-31f9-49bc-8bc6-cc8cf5a99d12&deploymentId=c30728d-31f9-49bc-8bc6-cc8cf5a99d13
 
-if there are too many voices,  it is recommended to have some code to construct the URL dynamically based on the SSML content. 
+if there are too many voices to put into the URL,  it is recommended to have some code to construct the URL dynamically based on the SSML content. 
 
