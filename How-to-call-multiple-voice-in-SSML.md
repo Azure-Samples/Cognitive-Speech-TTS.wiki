@@ -27,3 +27,5 @@ https://eastasia.voice.speech.microsoft.com/cognitiveservices/v1?deploymentId=c3
 
 If there are too many voices (more than 10) to put into the URL,  it is recommended to have some code to construct the URL dynamically based on the SSML content. 
 
+# Other Notes
+Currently we don't support to mix custom voice and standard voice in one SSML
