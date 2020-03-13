@@ -4,7 +4,7 @@ Customer may want to use multiple voices in one SSML to deliver some interesting
 
 To use multiple standard voices, one should have SSML composed to refer to the voices to be used. 
 
-`` 
+``` 
 <speak version="1.0" xmlns="https://www.w3.org/2001/10/synthesis" xml:lang="en-US">
     <voice name="en-US-AriaNeural">
         This is the text that is spoken.
@@ -12,19 +12,44 @@ To use multiple standard voices, one should have SSML composed to refer to the v
     <voice name="en-US-GuyNeural">
         This is the text that is spoken.
     </voice>
-</speak> ``
+</speak> 
+```
 
 then everything is the same like SSML with single voice. 
 
 # Multiple Custom Voices
-For customer voice, currently the custom endpoint needs to have the custom voice deployment id.
+For custom voice, currently the custom endpoint needs to have the custom voice deployment id.
 Refer to: 
 https://docs.microsoft.com/bs-latn-ba/azure/cognitive-services/speech-service/regions#custom-voices
 
-To access multiple custom voices in the SSML like above,  the endpoint also needs to have multiple deployment IDs. 
+To access multiple custom voices in the SSML like above, each voice need to be deployed into their own endpoint. Then use multiple `deploymentId` parameter in endpoint URL to specify the voices needed.
+
 For example: 
 
-https://eastasia.voice.speech.microsoft.com/cognitiveservices/v1?deploymentId=c30728d-31f9-49bc-8bc6-cc8cf5a99d11&deploymentId=c30728d-31f9-49bc-8bc6-cc8cf5a99d12&deploymentId=c30728d-31f9-49bc-8bc6-cc8cf5a99d13
+If there are 3 voices deployed in custom voice into 3 endpoints
+| Voice Name | Endpoint URL |
+| --- | --- |
+| VoiceA | https\://eastasia.voice.speech.microsoft.com/cognitiveservices/v1?deploymentId=**44aa21a9-56cb-4959-b4c8-91a14a68b0b2** |
+| VoiceB | https\://eastasia.voice.speech.microsoft.com/cognitiveservices/v1?deploymentId=**da90e300-3f79-462e-85cc-dac44b44ad33** |
+| VoiceC | https\://eastasia.voice.speech.microsoft.com/cognitiveservices/v1?deploymentId=**3655bafe-073a-4291-aae7-7d2e7160b0f6** |
+
+Combine their `deploymentId` into one URL to access the 3 voices in one endpoint:
+https\://eastasia.voice.speech.microsoft.com/cognitiveservices/v1?deploymentId=**44aa21a9-56cb-4959-b4c8-91a14a68b0b2**&deploymentId=**da90e300-3f79-462e-85cc-dac44b44ad33**&deploymentId=**3655bafe-073a-4291-aae7-7d2e7160b0f6**
+
+With the following SSML:
+```
+<speak version="1.0" xmlns="https://www.w3.org/2001/10/synthesis" xml:lang="en-US">
+    <voice name="VoiceA">
+        This is VoiceA.
+    </voice>
+    <voice name="VoiceB">
+        Then VoiceB.
+    </voice>
+    <voice name="VoiceC">
+        And this is VoiceC.
+    </voice>
+</speak> 
+```
 
 If there are too many voices (more than 10) to put into the URL,  it is recommended to have some code to construct the URL dynamically based on the SSML content. 
 
