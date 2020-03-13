@@ -1,4 +1,4 @@
-Customer may want to use multiple voiced in one SSML. Azure TTS support combing multiple voice with SSML. 
+Customer may want to use multiple voices in one SSML to deliver some interesting experiences like role play story telling. Azure TTS support combing multiple voices with SSML. 
 
 # Multiple standard voices
 
