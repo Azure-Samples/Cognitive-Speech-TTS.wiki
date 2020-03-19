@@ -18,9 +18,15 @@ To do it, one can try below method.
 
 # Connected Car
 In car scenario, normally TTS still needs to work when disconnected.
-So it is desired to have a hybrid design which can 
-- use online TTS when there is connection 
-- fallback to a device voice in the same voice talent when disconnected. 
+So it is desired to have a hybrid design.
+
+There could be different skills in car scenario
+- If it is an online skill like weather, recommend to call TTS, compress the audio with silk/ogg/mp3 and send to the car head unit to render
+- If it is an on device skills like opening the window, use below policy
+1. use online TTS when there is connection. 
+2. fallback to a device voice in the same voice talent when disconnected. 
+
+We offer hybrid solution for connected car scenario 
 
 # Accessibility 
 Windows 10 OS provides more than 40+ locales TTS for accessibility scenario. 
