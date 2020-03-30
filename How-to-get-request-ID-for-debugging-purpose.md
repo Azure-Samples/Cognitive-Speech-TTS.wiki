@@ -5,7 +5,7 @@ When using Azure TTS service, one can record the request ID of each synthesis tu
 ## Using speech SDK
 
 We recommend to use the speech SDK as it can reduce your developing work and improve the performance.
-You can record the [ResultId](https://docs.microsoft.com/api/microsoft.cognitiveservices.speech.speechsynthesisresult.resultid?view=azure-dotnet#Microsoft_CognitiveServices_Speech_SpeechSynthesisResult_ResultId) property of `SpeechSynthsisResult` and attach it when you open a [GitHub issuse](https://github.com/Azure-Samples/cognitive-services-speech-sdk/issues), [Stack Overflow question](https://stackoverflow.com/questions/tagged/microsoft-cognitive+speech), or [Azure ticket](https://docs.microsoft.com/azure/azure-supportability/how-to-create-azure-support-request).
+You can record the [ResultId](https://docs.microsoft.com/dotnet/api/microsoft.cognitiveservices.speech.speechsynthesisresult.resultid?view=azure-dotnet#Microsoft_CognitiveServices_Speech_SpeechSynthesisResult_ResultId) property of `SpeechSynthesisResult` and attach it when you open a [GitHub issue](https://github.com/Azure-Samples/cognitive-services-speech-sdk/issues), [Stack Overflow question](https://stackoverflow.com/questions/tagged/microsoft-cognitive+speech), or [Azure ticket](https://docs.microsoft.com/azure/azure-supportability/how-to-create-azure-support-request).
 
 More generally, you can [enable logging of the SDK](https://docs.microsoft.com/azure/cognitive-services/speech-service/how-to-use-logging) and send the log to our support team when you need help.
 
