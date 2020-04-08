@@ -27,8 +27,9 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 - [[How to call multiple voice in SSML]]
 
 # Community Contributions
-- (external) <a href="https://github.com/pviotti/sayit" target="_blank">Call Azure TTS on command line</a>
-- (external) <a href="https://dev.to/expertsinside/using-powershell-and-azure-cognitive-services-to-convert-text-to-speech-3cc?WT.mc_id=link-twitter-jeliknes" target="_blank">Call Azure TTS from powershell</a>
+- (external) <a href="https://github.com/pviotti/sayit">Call Azure TTS on command line</a>
+- (external) <a href="https://dev.to/expertsinside/using-powershell-and-azure-cognitive-services-to-convert-text-to-speech-3cc?WT.mc_id=link-twitter-jeliknes">Call Azure TTS from PowerShell</a>
+- (external) <a href="https://github.com/muschellij2/mscstts">R package mscstts as a client to call Azure TTS from R</a>
 
 # How to get support
 - open a [github issue](https://github.com/Azure-Samples/Cognitive-Speech-TTS/issues) for programming issues
