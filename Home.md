@@ -25,6 +25,7 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 - [[How to onboard custom neural voices]]
 - [[How to do stress test]]
 - [[How to call multiple voice in SSML]]
+- [[How to scale TTS output duration to a given length]]
 
 # Community Contributions
 - (external) <a href="https://github.com/pviotti/sayit">Call Azure TTS on command line</a>
