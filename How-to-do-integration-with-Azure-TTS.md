@@ -28,3 +28,8 @@ We recommend to add trace ID for each request. so it is good to debug an issue l
 In general, if you have higher demand for request per second than default, engage the Azure support or your Azure contacts, we will respond quickly.
 
 [[How to increase TTS request limits?]]
+
+# How to reduce latency of SDK
+For service to service call, it is better to use synthesis pool which can save connection time for each request. 
+
+https://github.com/Azure-Samples/cognitive-services-speech-sdk/blob/master/samples/java/jre/console/src/com/microsoft/cognitiveservices/speech/samples/console/SpeechSynthesisScenarioSamples.java
