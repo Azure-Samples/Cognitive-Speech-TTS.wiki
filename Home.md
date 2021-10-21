@@ -8,6 +8,7 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 - [[Where can I see the demo or app using Azure TTS service?]]
 - [[Cloud vs Edge TTS]]
 - [[Typical TTS Scenario]]
+- [[Hybrid TTS Update History]]
 
 # Technical HowTos 
 - [[How to do integration with Azure TTS]]
