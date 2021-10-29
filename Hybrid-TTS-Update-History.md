@@ -17,5 +17,5 @@ Hybrid TTS is an advanced feature to enable embed devices with cloud AI model. T
 * 引入最新的音频编码，实现更低带宽更低延迟
 * 升级情感模型，风格MOS提升约0.05
 * 减少语音合成模块在特定条件下的启动时间
-* 修复极个别情况下，文本带有特殊Unicode字符的崩溃问题
+* 修复极个别情况下，文本带有特殊Unicode字符造成的崩溃
 * 修复在反复终止操作时，语音合成随机性服务停止的问题
