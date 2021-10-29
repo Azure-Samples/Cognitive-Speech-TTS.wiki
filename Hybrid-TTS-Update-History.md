@@ -2,7 +2,7 @@ Hybrid TTS is an advanced feature to enable embed devices with cloud AI model. T
 
 2021.10 Hybrid TTS Updates
 * Optimize zh-CN POI pronunciation in Beijing, Shanghai, Guangzhou
-* Improve polyphony and person name reading
+* Improve zh-CN polyphony and person name reading
 * Improve cache algorithm with background updating feature
 * Introduce new codec for lower bandwidth and lower latency
 * Reduce TTS initial time in some conditions
@@ -11,7 +11,7 @@ Hybrid TTS is an advanced feature to enable embed devices with cloud AI model. T
 
 2021.10 混合云语音合成产品更新
 * 优化中文北京、上海、广州POI发音规则
-* 提升多音字，人名发音准确率
+* 提升中文多音字，人名发音准确率
 * 提升缓存算法，加入后台线程更新功能
 * 引入最新的音频编码，实现更低带宽更低延迟
 * 减少语音合成模块在特定条件下的启动时间
