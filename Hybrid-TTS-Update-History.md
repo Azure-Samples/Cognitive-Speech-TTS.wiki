@@ -2,15 +2,15 @@ Hybrid TTS is an advanced feature to enable embed devices with cloud AI model. T
 
 2021.11 Hybrid TTS Updates
 * Improve offline model CPU throttling feature
-* Update the pronunciation dictionary, fixed 127 related issues
+* Update the pronunciation dictionary, fixed 127 car domain related issues
 * Add a new zh-CN male voice hybrid model (Yunxi)
 * Optimize the online mix-lingual pronunciation quality
 * Optimize the online model word breaking, emphasis, prosody
 
 2021.11 混合云语音合成产品更新
 * 增强离线模型的CPU限速控制功能
-* 更新中文发音字典，修正127个发音问题
-* 新增中文男声混合云模型(云希)
+* 更新中文发音字典，修正127个车载场景发音问题
+* 新增一个中文男声混合云模型(云希)
 * 优化在线模型双语混读发音质量
 * 优化在线模型断句、重音、语调发音质量
 
