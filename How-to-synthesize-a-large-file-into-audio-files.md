@@ -1,0 +1,62 @@
+if you have a large text file to synthesize into audio file, here is a way:
+
+1. split the text file into pararaph using by \n or \r.  This is because the real time endpoint has a limit of 10 min audio. 
+
+2. call SDK to synthesize one by one into the same mp3 file. It has some retrying when the synthesis fails for one paragraph. 
+
+
+
+        public static void SynthesisSsmlToMp3File(string voiceName, string style, string[] paragraphs, string file)
+        {
+            var config = SpeechConfig.FromSubscription("Your key", "you region");
+
+            // Sets the synthesis output format.
+            // The full list of supported format can be found here:
+            // https://docs.microsoft.com/azure/cognitive-services/speech-service/rest-text-to-speech#audio-outputs
+            // config.SetSpeechSynthesisOutputFormat((SpeechSynthesisOutputFormat)Enum.Parse(typeof(SpeechSynthesisOutputFormat), codec));
+            config.SpeechSynthesisVoiceName = voiceName;
+            config.SetSpeechSynthesisOutputFormat(SpeechSynthesisOutputFormat.Audio24Khz96KBitRateMonoMp3);
+
+            // Creates a speech synthesizer using file as audio output.
+            // Replace with your own audio file name.
+            System.Diagnostics.Stopwatch sw = new System.Diagnostics.Stopwatch();
+            sw.Start();
+            var fileName = voiceName + ".mp3";
+            using (var fileOutput = AudioConfig.FromWavFileOutput(file))
+            using (var synthesizer = new SpeechSynthesizer(config, fileOutput))
+            {
+                foreach (string pargraph in paragraphs)
+                {
+                    var ssml = GenerateSsml(voiceName, pargraph, style);
+
+                    int retry = 3;
+                    while (retry > 0)
+                    {
+                        using (var result = synthesizer.SpeakSsmlAsync(ssml).Result)
+                        {
+                            if (result.Reason == ResultReason.SynthesizingAudioCompleted)
+                            {
+                                Console.WriteLine($"success on {voiceName}{ssml} {result.ResultId} in {sw.ElapsedMilliseconds} msec");
+                                break;
+                            }
+                            else if (result.Reason == ResultReason.Canceled)
+                            {
+                                Console.WriteLine($"failed on {voiceName}{ssml} {result.ResultId}");
+                                var cancellation = SpeechSynthesisCancellationDetails.FromResult(result);
+                                Console.WriteLine($"CANCELED: Reason={cancellation.Reason}");
+
+                                if (cancellation.Reason == CancellationReason.Error)
+                                {
+                                    Console.WriteLine($"CANCELED: ErrorCode={cancellation.ErrorCode}");
+                                    Console.WriteLine($"CANCELED: ErrorDetails=[{cancellation.ErrorDetails}]");
+                                    Console.WriteLine($"CANCELED: Did you update the subscription info?");
+                                }
+                            }
+
+                            retry--;
+                            Console.WriteLine("retrying again...");
+                        }
+                    }
+                }
+            }
+        }
