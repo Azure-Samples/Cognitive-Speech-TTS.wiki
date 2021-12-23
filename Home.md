@@ -17,7 +17,6 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 - [[How to get request ID for debugging purpose]]
 - [[How to get word time stamp events using Azure TTS]]
 - [[How to use SSML]]
-- [[How to synthesize long sentences to a single audio file]]
 - [[How to use cognitive service TTS SR in IVR]]
 - [[How to reduce HTTP call latency to TTS service]]
 - [[How to choose different audio output format]]
