@@ -1,7 +1,19 @@
-if you have a large text file to synthesize into audio file, here is a way:
+# How to synthesize long sentences to a single audio file
 
+The [Microsoft cognitive text-to-speech service](https://azure.microsoft.com/services/cognitive-services/text-to-speech/) has some limits, e.g.
+
+- The request SSML cannot be more than 10 minute audio 
+- The [voice elements](https://docs.microsoft.com/azure/cognitive-services/speech-service/speech-synthesis-markup#use-multiple-voices) in a single request should less or equal than 50
+
+In some scenarios where we want to synthesize a long paragraph into a single audio file. We can use the [speech SDK](https://docs.microsoft.com/azure/cognitive-services/speech-service/speech-sdk) to solve this problem.
+
+# Here is how: 
+
+Firstly, create an `audioConfig` using `AudioConfig.FromWavFileOutput`, based on which, create a synthesizer.
+Then call `speak` method many times with shorter sentences, the generated audio for multi speaks will be saved in a single audio file.
+
+The below example does in this way:
 1. split the text file into pararaph using by \n or \r.  This is because the real time endpoint has a limit of 10 min audio. 
-
 2. call SDK to synthesize one by one into the same mp3 file. It has some retrying when the synthesis fails for one paragraph. 
 
 
