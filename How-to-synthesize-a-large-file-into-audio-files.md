@@ -1,4 +1,4 @@
-# How to synthesize long sentences to a single audio file
+# Limit of one synthesis request
 
 The [Microsoft cognitive text-to-speech service](https://azure.microsoft.com/services/cognitive-services/text-to-speech/) has some limits, e.g.
 
