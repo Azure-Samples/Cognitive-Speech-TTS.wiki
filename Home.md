@@ -3,7 +3,7 @@
 This wiki lists some tips of using Azure TTS service. Here you can find some common asked questions or issues raised, technical howtos and the release update notes for the new features. It is maintained by the Azure TTS engineering team and is meant to be supplement for the [official Azure speech documentation](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/text-to-speech). 
 
 # Introduction 
-- [[Why Azure TTS?]]
+- [[Why Azure TTS]]
 - [[How Neural TTS works]]
 - [[Where can I see the demo or app using Azure TTS service?]]
 - [[Cloud vs Edge TTS]]
@@ -13,7 +13,7 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 # Technical HowTos 
 - [[How to do integration with Azure TTS]]
 - [[How to deploy TTS containers]]
-- [[How to increase TTS request limits?]]
+- [[How to increase TTS request limits]]
 - [[How to get request ID for debugging purpose]]
 - [[How to get word time stamp events using Azure TTS]]
 - [[How to use SSML]]
