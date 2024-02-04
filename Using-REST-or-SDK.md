@@ -1,5 +1,5 @@
 # Recommendation:
-We recommend using SDK to call TTS service instead of SDK:
+We recommend using SDK to call TTS service instead of REST:
 
 - SDK can support events like word boundary / visemes / bookmarks etc. 
 - easy-to-use streaming mode to allow you get audio chunks before whole request is synthesized.
