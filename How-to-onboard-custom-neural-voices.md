@@ -1,8 +1,4 @@
-# Neural Custom Voice Application
-Currently it is a gated process
-
-Here is Neural custom voice application form.   You can submit and we can follow it up quickly 
-https://forms.office.com/Pages/ResponsePage.aspx?id=v4j5cvGGr0GRqy180BHbR3f_-mitwQlFp-aY9u7mCfFUQjJSQ09NMkY1QVRDTU4yNjRUVzBEREVGVCQlQCN0PWcu
+You can find detailed documents about custom neural voice [here](https://learn.microsoft.com/azure/ai-services/speech-service/custom-neural-voice). 
 
 # Self-serve building
 
