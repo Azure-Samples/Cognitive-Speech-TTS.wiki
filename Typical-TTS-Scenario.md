@@ -14,7 +14,7 @@ There are two options:
 # Audio Content Generation 
 TTS can be used to turn a long article or even book into audio files. 
 To do it, one can try below method.  
-- [[How to synthesize long sentences to a single audio file]]
+- [[How to synthesize a large file into audio files]]
 
 # Connected Car
 In car scenario, normally TTS still needs to work when disconnected.
