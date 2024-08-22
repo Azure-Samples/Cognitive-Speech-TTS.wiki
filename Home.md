@@ -18,17 +18,17 @@ This wiki lists some tips of using Azure TTS service. Here you can find some com
 - [[How to use SSML]]
 - [[How to use cognitive service TTS SR in IVR]]
 - [[How to choose different audio output format]]
-- [[What is the latency of calling Azure TTS]]
 - [[How to onboard custom neural voices]]
-- [[How to do stress test]]
 - [[How to call multiple voice in SSML]]
 - [[How to scale TTS output duration to a given length]]
 - [[How to synthesize a large file into audio files]]
 - [[Using REST or SDK]]
 - Optimize latency in server scenario
+  - [[What is the latency of calling Azure TTS]]
   - [[How to reduce HTTP call latency to TTS service]]
-  - [[How to increase TTS request limits?]]
   - [[The best practice to call TTS service in server scenario]]
+  - [[How to increase TTS request limits?]]
+  - [[How to do stress test]]
 
 # Community Contributions
 - (external) <a href="https://github.com/pviotti/sayit">Call Azure TTS on command line</a>
