@@ -36,4 +36,4 @@ For full SSML document, please see [SSML document](https://docs.microsoft.com/en
 <speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' xmlns:mstts='https://www.w3.org/2001/mstts' xml:lang='en-US'><voice xml:lang='en-US' xml:gender='Female' name='Microsoft Server Speech Text to Speech Voice (en-US, JessaNeural)'>Hello, <phoneme alphabet='ups' ph='jh i n i'>Jeanne</phoneme></voice></speak>
 ``
 
-More complete document on [phonemes](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/speech-synthesis-markup#use-phonemes-to-improve-pronunciation)
+More complete document on [Pronunciation with SSML](https://learn.microsoft.com/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation)
