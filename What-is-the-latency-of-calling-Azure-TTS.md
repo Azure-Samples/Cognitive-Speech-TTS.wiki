@@ -7,4 +7,4 @@ To conduct a latency test, here are a few check list
 - make sure to reuse http connection or synthesizer object in SDK which can reduce re-connection latencies. 
 - try multiple times to calculate average, percentile latency numbers. 
 
-We have multiple partners in 1st and 3rd party chosen to use Azure TTS in real time applications. See more on - [[Where can I see the demo or app using cognitive TTS service?]]
+We have multiple partners in 1st and 3rd party chosen to use Azure TTS in real time applications. See more on - [[Where can I see the demo or app using Azure TTS service?]]
