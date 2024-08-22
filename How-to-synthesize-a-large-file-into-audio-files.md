@@ -9,6 +9,12 @@ In some scenarios where we want to synthesize a long paragraph into a single aud
 
 # Here is how: 
 
+## Option 1: Use batch synthesis API
+Batch synthesis API is the recommended solution to generate large audio file. For details, see [Batch synthesis API for text to speech](https://learn.microsoft.com/azure/ai-services/speech-service/batch-synthesis).  
+You can find sample code [here](https://github.com/Azure-Samples/cognitive-services-speech-sdk/blob/master/samples/batch-synthesis/README.md).
+
+## Option 2: Use real time synthesis API
+
 Firstly, create an `audioConfig` using `AudioConfig.FromWavFileOutput`, based on which, create a synthesizer.
 Then call `speak` method many times with shorter sentences, the generated audio for multi speaks will be saved in a single audio file.
 
