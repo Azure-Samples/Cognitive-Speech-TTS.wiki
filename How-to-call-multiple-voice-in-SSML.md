@@ -1,8 +1,8 @@
 Customer may want to use multiple voices in one SSML to deliver some interesting experiences like role play story telling. Azure TTS support combing multiple voices with SSML. 
 
-# Multiple Standard Voices
+# Multiple Prebuild Voices
 
-To use multiple standard voices, one should have SSML composed to refer to the voices to be used. 
+To use multiple prebuild voices, one should have SSML composed to refer to the voices to be used. 
 
 ``` 
 <speak version="1.0" xmlns="https://www.w3.org/2001/10/synthesis" xml:lang="en-US">
@@ -58,4 +58,4 @@ All `deploymentId` must be valid. Any invalid ID will fail the request.
 If there are too many voices (more than 10) to put into the URL,  it is recommended to have some code to construct the URL dynamically based on the SSML content. 
 
 # Other Notes
-Currently we don't support to mix custom voice and standard voice in one SSML
+Currently we don't support to mix custom voice and prebuild voice in one SSML
