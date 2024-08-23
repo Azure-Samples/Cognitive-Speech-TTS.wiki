@@ -1,4 +1,4 @@
-Text-to-speech from Azure Speech Services is a service that enables your applications, tools, or devices to convert text into natural human-like synthesized speech. Choose from platform voices, or create your own custom voice unique to your product or brand. 500+ platform voices are available in more than 150 locales. For a full list, see [supported languages and voices](https://learn.microsoft.com/azure/ai-services/speech-service/language-support?tabs=tts).
+Text-to-speech from Azure Speech Services is a service that enables your applications, tools, or devices to convert text into natural human-like synthesized speech. Choose from prebuild voices, or create your own custom voice unique to your product or brand. 500+ prebuild voices are available in more than 150 locales. For a full list, see [supported languages and voices](https://learn.microsoft.com/azure/ai-services/speech-service/language-support?tabs=tts).
 
 Overall Azure TTS is very suitable for various text to speech scenario. 
 - It has leading language coverage.
