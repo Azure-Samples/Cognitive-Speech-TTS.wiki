@@ -1,3 +1,5 @@
-By default,  The REST API limits requests to 25 per 5 seconds.
+By default, The real time synthesis API limits requests 200 per second. This is enough for almost all customers.
 
-Over the limit, it will be throttled. To increase the limit, open an Azure support ticket to increase the limit associated with your key.  https://docs.microsoft.com/en-us/azure/azure-supportability/how-to-create-azure-support-request
+When TTS service responses code 429, the most likely reason is that service doesn't have capacity to handle current requests. It will scale up soon and this issue will be recovered. Increase TPS limit doesn't help. [This](https://learn.microsoft.com/azure/ai-services/speech-service/speech-services-quotas-and-limits#general-best-practices-to-mitigate-throttling-during-autoscaling) is the best practices to resolve 429 error.
+
+When your requests over the limit, it will be throttled. Please check your current TPS. If it's really close to the limit, you can [open an Azure support ticket](https://learn.microsoft.com/azure/ai-services/speech-service/speech-services-quotas-and-limits#create-and-submit-a-support-request) to increase the limit. 
